@@ -62,3 +62,4 @@ Learn the pattern language before anything else. Even a twenty line `.hexpat` fo
 Imhex is an open source hex editor developed by WerWolv and its contributors. Imhex Portable 1 37 is an independent Windows portable build and is not affiliated with or endorsed by the upstream project. File formats and behavior may differ between upstream versions.
 
 <!-- m:f59c4aa0ce -->
+
